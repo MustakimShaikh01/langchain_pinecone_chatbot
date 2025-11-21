@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>LangChain + Pinecone Chatbot</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <h1>Chatbot with Memory (LangChain + Pinecone)</h1>
+      <div class="config">
+        <label>
+          Backend URL:
+          <input id="backendUrl" value="http://localhost:8001" />
+        </label>
+        <label>
+          Session ID:
+          <input id="sessionId" placeholder="leave empty to auto-generate" />
+        </label>
+        <button id="newSessionBtn">New Session</button>
+      </div>
+
+      <div id="chatWindow" class="chat-window"></div>
+
+      <form id="chatForm" class="chat-form">
+        <input
+          id="messageInput"
+          type="text"
+          placeholder="Type your message..."
+          autocomplete="off"
+        />
+        <button type="submit">Send</button>
+      </form>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
